@@ -1,1 +1,412 @@
 
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>پژوهش‌سرای دانش‌آموزی ابوعلی سینا</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Tahoma, Arial, sans-serif;
+  background: #f4f8fb;
+  color: #17324d;
+  line-height: 2;
+}
+
+header {
+  background: #102a43;
+  color: white;
+  padding: 22px 15px;
+  text-align: center;
+}
+
+header h1 {
+  color: #36d6ca;
+  font-size: 24px;
+}
+
+header p {
+  color: #d5e6ef;
+  font-size: 13px;
+}
+
+nav {
+  background: #087e83;
+  padding: 12px;
+  text-align: center;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  display: inline-block;
+  margin: 4px 9px;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #b9fff5;
+}
+
+.hero {
+  background: linear-gradient(135deg, #102a43, #087e83);
+  color: white;
+  text-align: center;
+  padding: 75px 20px;
+}
+
+.hero h2 {
+  font-size: 30px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  max-width: 650px;
+  margin: auto;
+}
+
+.hero a {
+  display: inline-block;
+  margin-top: 25px;
+  background: #36d6ca;
+  color: #102a43;
+  padding: 10px 25px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.container {
+  max-width: 1050px;
+  margin: auto;
+  padding: 35px 18px;
+}
+
+.section-title {
+  text-align: center;
+  color: #087e83;
+  margin-bottom: 25px;
+  font-size: 25px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.card {
+  background: white;
+  padding: 23px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px #102a4312;
+  border-bottom: 4px solid #36cfc5;
+}
+
+.card h3 {
+  color: #087e83;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+}
+
+.icon {
+  font-size: 35px;
+  margin-bottom: 8px;
+}
+
+.panel {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px #102a4312;
+  margin-top: 20px;
+}
+
+input, textarea, select {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border: 1px solid #ccd9e3;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 14px;
+  background: white;
+}
+
+textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+button {
+  background: #087e83;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-family: inherit;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+button:hover {
+  background: #065f63;
+}
+
+.notice {
+  background: #e1f5f3;
+  border-right: 4px solid #087e83;
+  padding: 15px;
+  border-radius: 8px;
+  margin: 15px 0;
+  font-size: 13px;
+}
+
+footer {
+  background: #102a43;
+  color: white;
+  text-align: center;
+  padding: 28px 15px;
+  margin-top: 40px;
+}
+
+footer p {
+  font-size: 13px;
+  color: #d5e6ef;
+}
+
+@media(max-width:600px) {
+  header h1 {
+    font-size: 19px;
+  }
+
+  .hero h2 {
+    font-size: 23px;
+  }
+
+  nav a {
+    font-size: 12px;
+    margin: 3px 5px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>پژوهش‌سرای دانش‌آموزی ابوعلی سینا</h1>
+  <p>پایگاه آموزش، خلاقیت و پژوهش دانش‌آموزی</p>
+</header>
+
+<nav>
+  <a href="#home">خانه</a>
+  <a href="#education">آموزش</a>
+  <a href="#posters">پوسترها</a>
+  <a href="#discussion">گفت‌وگو</a>
+  <a href="#competitions">مسابقات</a>
+  <a href="#about">درباره ما</a>
+</nav>
+
+<section class="hero" id="home">
+  <h2>به دنیای علم و خلاقیت خوش آمدید</h2>
+  <p>
+    اینجا فضایی برای یادگیری، پرسشگری،
+    تبادل اندیشه و شکوفایی استعدادهای دانش‌آموزان است.
+  </p>
+  <a href="#education">شروع یادگیری</a>
+</section>
+
+<main class="container">
+
+<section id="education">
+  <h2 class="section-title">📚 بخش‌های آموزشی</h2>
+
+  <div class="cards">
+    <div class="card">
+      <div class="icon">🔬</div>
+      <h3>علوم تجربی</h3>
+      <p>آموزش علوم، آزمایش‌های علمی و کشف شگفتی‌های طبیعت.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">📐</div>
+      <h3>ریاضی و فیزیک</h3>
+      <p>یادگیری مفاهیم ریاضی و فیزیک با روش‌های جذاب.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">💻</div>
+      <h3>فناوری و هوش مصنوعی</h3>
+      <p>آشنایی با دنیای برنامه‌نویسی و فناوری‌های نوین.</p>
+    </div>
+  </div>
+</section>
+
+<section id="posters" style="margin-top:55px">
+  <h2 class="section-title">🎨 گالری پوسترهای دانش‌آموزی</h2>
+
+  <div class="panel">
+    <h3>ارسال پوستر آموزشی</h3>
+    <p>دانش‌آموزان می‌توانند آثار آموزشی خود را برای بررسی ارسال کنند.</p>
+
+    <div class="notice">
+      پوسترها پس از بررسی و تأیید مدیر در گالری سایت منتشر خواهند شد.
+    </div>
+
+    <form id="posterForm">
+      <input type="text" placeholder="نام نمایشی دانش‌آموز" required>
+
+      <select required>
+        <option value="">پایه تحصیلی را انتخاب کنید</option>
+        <option>هفتم</option>
+        <option>هشتم</option>
+        <option>نهم</option>
+        <option>دهم</option>
+        <option>یازدهم</option>
+        <option>دوازدهم</option>
+      </select>
+
+      <input type="text" placeholder="عنوان پوستر" required>
+
+      <textarea placeholder="توضیحات کوتاه درباره پوستر" required></textarea>
+
+      <label>انتخاب تصویر پوستر:</label>
+      <input type="file" accept="image/*" required>
+
+      <button type="submit">ارسال برای بررسی</button>
+    </form>
+  </div>
+</section>
+
+<section id="discussion" style="margin-top:55px">
+  <h2 class="section-title">💬 تالار گفت‌وگوی دانش‌آموزان</h2>
+
+  <div class="cards">
+    <div class="card">
+      <div class="icon">🧪</div>
+      <h3>بحث‌های علمی</h3>
+      <p>پرسش و تبادل نظر درباره موضوعات علمی و آموزشی.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🤝</div>
+      <h3>همکاری دانش‌آموزی</h3>
+      <p>پیدا کردن هم‌فکرها برای انجام فعالیت‌های پژوهشی.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">❓</div>
+      <h3>پرسش و پاسخ</h3>
+      <p>طرح پرسش‌های درسی و علمی و دریافت پاسخ از دیگران.</p>
+    </div>
+  </div>
+
+  <div class="panel">
+    <h3>پیشنهاد موضوع برای گفت‌وگو</h3>
+    <form id="discussionForm">
+      <input type="text" placeholder="نام نمایشی" required>
+      <input type="text" placeholder="عنوان موضوع" required>
+      <textarea placeholder="متن پیام یا پرسش شما" required></textarea>
+      <button type="submit">ثبت موضوع</button>
+    </form>
+  </div>
+</section>
+
+<section id="competitions" style="margin-top:55px">
+  <h2 class="section-title">🏆 مسابقات و چالش‌های علمی</h2>
+
+  <div class="cards">
+    <div class="card">
+      <div class="icon">🧠</div>
+      <h3>چالش هوش و خلاقیت</h3>
+      <p>فعالیت‌های فکری و حل مسئله برای تقویت خلاقیت.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🔭</div>
+      <h3>چالش نجوم</h3>
+      <p>آشنایی با سیارات، ستارگان و شگفتی‌های جهان.</p>
+    </div>
+
+    <div class="card">
+      <div class="icon">🌱</div>
+      <h3>چالش محیط زیست</h3>
+      <p>ایده‌هایی برای حفاظت از طبیعت و محیط زیست.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about" style="margin-top:55px">
+  <h2 class="section-title">درباره پژوهش‌سرا</h2>
+
+  <div class="panel" style="text-align:center">
+    <p>
+      پژوهش‌سرای دانش‌آموزی ابوعلی سینا بستری
+      برای گسترش علم، آموزش، پژوهش و خلاقیت
+      در میان دانش‌آموزان است.
+    </p>
+    <p>
+      هدف ما ایجاد فضایی پویا برای یادگیری
+      و مشارکت علمی دانش‌آموزان است.
+    </p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <h3>پژوهش‌سرای دانش‌آموزی ابوعلی سینا</h3>
+  <p>آینده را با علم می‌سازیم 🌱</p>
+
+  <div style="margin-top:20px; padding-top:15px; border-top:1px solid #456;">
+    <p style="color:#36d6ca; font-size:15px;">
+      طراحی و توسعه وب‌سایت توسط
+    </p>
+
+    <h3 style="color:white; margin:8px 0;">
+      Haj Mamad V
+    </h3>
+
+    <h3 style="color:#36d6ca; margin:8px 0;">
+      mohammadhoseinvaladpour
+    </h3>
+
+    <p>طراح و توسعه‌دهنده وب‌سایت</p>
+  </div>
+
+  <p style="margin-top:15px; font-size:12px;">
+    تمامی حقوق این پایگاه محفوظ است.
+  </p>
+</footer>
+
+<script>
+document.getElementById("posterForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+  alert("فرم نمایشی آماده است. برای ارسال واقعی پوستر و بررسی مدیر، باید بخش پایگاه داده و ذخیره فایل را راه‌اندازی کنیم.");
+});
+
+document.getElementById("discussionForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+  alert("فرم گفت‌وگو آماده است. برای انتشار واقعی پیام‌ها باید سامانه ذخیره و مدیریت مطالب را اضافه کنیم.");
+});
+</script>
+
+</body>
+</html>
+
